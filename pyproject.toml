@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "heptoolkit"
+version = "1.0.0"
+description = "Meta-package for heptoolkit modules"
+dependencies = []
+
+[project.optional-dependencies]
+
+# --- Local dev extras (editable) ---
+dev-fileinfo = ["-e ../heptoolkit-fileinfo"]
+
+# --- GitHub extras ---
+fileinfo = ["git+https://github.com/neko-0/heptoolkit-fileinfo.git@main#egg=heptoolkit-fileinfo"]
+
+# --- Combined dev for convenience ---
+dev = ["-e ../heptoolkit-fileinfo"]
